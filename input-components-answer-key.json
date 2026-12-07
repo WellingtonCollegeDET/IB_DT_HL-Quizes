@@ -1,0 +1,738 @@
+[
+  {
+    "question_id": 1,
+    "kind": "mcq",
+    "image": "images/push_to_make_switch_symbol.png",
+    "image_source": "symbol",
+    "question": "What is this component?",
+    "correct_answers": [
+      "Push to Make switch"
+    ],
+    "why": "Touch, object Proximity. Human input"
+  },
+  {
+    "question_id": 2,
+    "kind": "multi",
+    "image": "images/push_to_make_switch_photo.jpg",
+    "image_source": "photo",
+    "question": "Which statements apply to this component? (Select ALL that apply)",
+    "correct_answers": [
+      "Momentary (doesn’t latch) Off until pressed (like keyboard button) Limit switches",
+      "Touch, object Proximity. Human input"
+    ],
+    "why": "Answer: Push to Make switch"
+  },
+  {
+    "question_id": 3,
+    "kind": "mcq",
+    "image": "images/push_to_break_switch_photo.jpg",
+    "image_source": "photo",
+    "question": "What is this component?",
+    "correct_answers": [
+      "Push to Break switch"
+    ],
+    "why": "Touch, object Proximity. Human input"
+  },
+  {
+    "question_id": 4,
+    "kind": "multi",
+    "image": "images/push_to_break_switch_symbol.png",
+    "image_source": "symbol",
+    "question": "Which statements apply to this component? (Select ALL that apply)",
+    "correct_answers": [
+      "Touch, object Proximity. Human input",
+      "Momentary (doesn’t latch) ON until pressed Better for limit switches (as cuts power - fail safe!)"
+    ],
+    "why": "Answer: Push to Break switch"
+  },
+  {
+    "question_id": 5,
+    "kind": "mcq",
+    "image": "images/single_pole_single_throw_switch_symbol.png",
+    "image_source": "symbol",
+    "question": "What is this component?",
+    "correct_answers": [
+      "Single Pole, Single throw Switch"
+    ],
+    "why": "Touch, object Proximity. Human input"
+  },
+  {
+    "question_id": 6,
+    "kind": "multi",
+    "image": "images/single_pole_single_throw_switch_photo.png",
+    "image_source": "photo",
+    "question": "Which statements apply to this component? (Select ALL that apply)",
+    "correct_answers": [
+      "Touch, object Proximity. Human input",
+      "Switch between 2 different circuits. Can be wired as PTM or PTB. Typical simple power on/off switch."
+    ],
+    "why": "Answer: Single Pole, Single throw Switch"
+  },
+  {
+    "question_id": 7,
+    "kind": "mcq",
+    "image": "images/single_pole_double_throw_switch_photo.jpg",
+    "image_source": "photo",
+    "question": "What is this component?",
+    "correct_answers": [
+      "Single Pole, Double throw switch"
+    ],
+    "why": "Touch, object Proximity. Human input"
+  },
+  {
+    "question_id": 8,
+    "kind": "multi",
+    "image": "images/single_pole_double_throw_switch_symbol.png",
+    "image_source": "symbol",
+    "question": "Which statements apply to this component? (Select ALL that apply)",
+    "correct_answers": [
+      "Touch, object Proximity. Human input",
+      "Latching (stays in position) - like light switch - Can switch between two circuit paths (e.g. for high speed/low speed selection on a drill)"
+    ],
+    "why": "Answer: Single Pole, Double throw switch"
+  },
+  {
+    "question_id": 9,
+    "kind": "mcq",
+    "image": "images/microswitch_typically_it_s_spdt_symbol.png",
+    "image_source": "symbol",
+    "question": "What is this component?",
+    "correct_answers": [
+      "Microswitch (typically it's SPDT)"
+    ],
+    "why": "Touch, Proximity. Human input, machine positioning"
+  },
+  {
+    "question_id": 10,
+    "kind": "multi",
+    "image": "images/microswitch_typically_it_s_spdt_photo.png",
+    "image_source": "photo",
+    "question": "Which statements apply to this component? (Select ALL that apply)",
+    "correct_answers": [
+      "Digital",
+      "X,Y,Z limits on 3D printers, CAM machinery. Robotics. Usually have a lever/roller/plunger mechanism to amplify the sensitivity or responsiveness of the button."
+    ],
+    "why": "Answer: Microswitch (typically it's SPDT)"
+  },
+  {
+    "question_id": 11,
+    "kind": "mcq",
+    "image": "images/dpdt_switch_photo.jpg",
+    "image_source": "photo",
+    "question": "What is this component?",
+    "correct_answers": [
+      "DPDT Switch"
+    ],
+    "why": "Touch, Proximity. Human input"
+  },
+  {
+    "question_id": 12,
+    "kind": "multi",
+    "image": "images/dpdt_switch_symbol.png",
+    "image_source": "symbol",
+    "question": "Which statements apply to this component? (Select ALL that apply)",
+    "correct_answers": [
+      "Digital",
+      "Touch, Proximity. Human input"
+    ],
+    "why": "Answer: DPDT Switch"
+  },
+  {
+    "question_id": 13,
+    "kind": "mcq",
+    "image": "images/ldr_symbol.png",
+    "image_source": "symbol",
+    "question": "What is this component?",
+    "correct_answers": [
+      "LDR"
+    ],
+    "why": "Reacts to light (resistance decreases the brighter it gets)"
+  },
+  {
+    "question_id": 14,
+    "kind": "multi",
+    "image": "images/ldr_photo.png",
+    "image_source": "photo",
+    "question": "Which statements apply to this component? (Select ALL that apply)",
+    "correct_answers": [
+      "Solar lights, auto car headlights, phones (adjusting backlight / camera based on conditions)",
+      "Analogue"
+    ],
+    "why": "Answer: LDR"
+  },
+  {
+    "question_id": 15,
+    "kind": "mcq",
+    "image": "images/variable_resistor_photo.png",
+    "image_source": "photo",
+    "question": "What is this component?",
+    "correct_answers": [
+      "Variable Resistor"
+    ],
+    "why": "Reacts to rotational (or linear) movement. Resistance changes with amount of rotational or linear movement. (Has only 2 legs)"
+  },
+  {
+    "question_id": 16,
+    "kind": "multi",
+    "image": "images/variable_resistor_symbol.png",
+    "image_source": "symbol",
+    "question": "Which statements apply to this component? (Select ALL that apply)",
+    "correct_answers": [
+      "Reacts to rotational (or linear) movement. Resistance changes with amount of rotational or linear movement. (Has only 2 legs)",
+      "Human input device (volume controls, faders) Calibration or fine tuning of circuits (where re-coding or changing components to get desired behaviour would be unfeasible)"
+    ],
+    "why": "Answer: Variable Resistor"
+  },
+  {
+    "question_id": 17,
+    "kind": "mcq",
+    "image": "images/potentiometer_symbol.png",
+    "image_source": "symbol",
+    "question": "What is this component?",
+    "correct_answers": [
+      "Potentiometer"
+    ],
+    "why": "Reacts to rotational (or linear) movement. Resistance changes with amount of rotational or linear movement. (Has 3 legs - more common than Variable resistors) Easier to connect to"
+  },
+  {
+    "question_id": 18,
+    "kind": "multi",
+    "image": "images/potentiometer_photo.png",
+    "image_source": "photo",
+    "question": "Which statements apply to this component? (Select ALL that apply)",
+    "correct_answers": [
+      "Human input device (volume controls, faders) Calibration or fine tuning of circuits (where re-coding or changing components to get desired behaviour would be unfeasible) Stick a float on an arm to a potentiometer and it can give you an analogue reading of liquid level in a container. Very versatile.",
+      "Analogue"
+    ],
+    "why": "Answer: Potentiometer"
+  },
+  {
+    "question_id": 19,
+    "kind": "mcq",
+    "image": "images/thermistor_photo.png",
+    "image_source": "photo",
+    "question": "What is this component?",
+    "correct_answers": [
+      "Thermistor"
+    ],
+    "why": "Reacts to temperature. Typically, resistance decreases with temperature (but are alternative versions) Limited to low to around 200 degree temperature ranges"
+  },
+  {
+    "question_id": 20,
+    "kind": "multi",
+    "image": "images/thermistor_symbol.png",
+    "image_source": "symbol",
+    "question": "Which statements apply to this component? (Select ALL that apply)",
+    "correct_answers": [
+      "Ovens, Car air conditioning, central heating theromstat… loads of places!",
+      "Reacts to temperature. Typically, resistance decreases with temperature (but are alternative versions) Limited to low to around 200 degree temperature ranges"
+    ],
+    "why": "Answer: Thermistor"
+  },
+  {
+    "question_id": 21,
+    "kind": "mcq",
+    "image": "images/bi_metallic_thermal_switch_symbol.png",
+    "image_source": "symbol",
+    "question": "What is this component?",
+    "correct_answers": [
+      "Bi-Metallic Thermal switch"
+    ],
+    "why": "Breaks (or makes) circuit when a predetermined temperature is reached - Uses the principals that different metals expand and contract at different rates. This causes a bending motion when hot, breaking the switch."
+  },
+  {
+    "question_id": 22,
+    "kind": "multi",
+    "image": "images/bi_metallic_thermal_switch_photo.png",
+    "image_source": "photo",
+    "question": "Which statements apply to this component? (Select ALL that apply)",
+    "correct_answers": [
+      "Kettles. Electric Thermostats in car engines or other applications. Emergency overheating 'shut off' for things like ovens, appliances.",
+      "Breaks (or makes) circuit when a predetermined temperature is reached - Uses the principals that different metals expand and contract at different rates. This causes a bending motion when hot, breaking the switch."
+    ],
+    "why": "Answer: Bi-Metallic Thermal switch"
+  },
+  {
+    "question_id": 23,
+    "kind": "mcq",
+    "image": "images/thermocouple_photo.png",
+    "image_source": "photo",
+    "question": "What is this component?",
+    "correct_answers": [
+      "Thermocouple"
+    ],
+    "why": "Produces a changing voltage based on the temperature at a junction - Able to handle EXTREME heat depending on the metals used"
+  },
+  {
+    "question_id": 24,
+    "kind": "multi",
+    "image": "images/thermocouple_symbol.png",
+    "image_source": "symbol",
+    "question": "Which statements apply to this component? (Select ALL that apply)",
+    "correct_answers": [
+      "Produces a changing voltage based on the temperature at a junction - Able to handle EXTREME heat depending on the metals used",
+      "Very high temperature applications (in the high hundreds to 1000's degrees)"
+    ],
+    "why": "Answer: Thermocouple"
+  },
+  {
+    "question_id": 25,
+    "kind": "mcq",
+    "image": "images/digital_temperature_sensor_ds18b20_or_similar_photo.png",
+    "image_source": "symbol",
+    "question": "What is this component?",
+    "correct_answers": [
+      "Digital temperature sensor (DS18B20 or similar)"
+    ],
+    "why": "Provides a digital data 'temperature value' from whatever it is measuring (no need to calibrate in the code)"
+  },
+  {
+    "question_id": 26,
+    "kind": "multi",
+    "image": "images/digital_temperature_sensor_ds18b20_or_similar_photo.png",
+    "image_source": "photo",
+    "question": "Which statements apply to this component? (Select ALL that apply)",
+    "correct_answers": [
+      "Sensing temperature where you want to directly interface with microcontroller and no faffing with calibrating temperature Vs voltage measured.",
+      "Provides a digital data 'temperature value' from whatever it is measuring (no need to calibrate in the code)"
+    ],
+    "why": "Answer: Digital temperature sensor (DS18B20 or similar)"
+  },
+  {
+    "question_id": 27,
+    "kind": "mcq",
+    "image": "images/ultrasonic_range_finder_sensor_photo.png",
+    "image_source": "photo",
+    "question": "What is this component?",
+    "correct_answers": [
+      "Ultrasonic range finder Sensor"
+    ],
+    "why": "Measures distance by sending an ultrasonic sound wave out, and determining the time it takes to return. Distance = Speed X time (speed of sound is known constant) Sends DIGITAL data to microcontroller."
+  },
+  {
+    "question_id": 28,
+    "kind": "multi",
+    "image": "images/ultrasonic_range_finder_sensor_symbol.png",
+    "image_source": "symbol",
+    "question": "Which statements apply to this component? (Select ALL that apply)",
+    "correct_answers": [
+      "Measures distance by sending an ultrasonic sound wave out, and determining the time it takes to return. Distance = Speed X time (speed of sound is known constant) Sends DIGITAL data to microcontroller.",
+      "Car parking sensors Robotics and automation"
+    ],
+    "why": "Answer: Ultrasonic range finder Sensor"
+  },
+  {
+    "question_id": 29,
+    "kind": "mcq",
+    "image": "images/reed_switch_symbol.png",
+    "image_source": "symbol",
+    "question": "What is this component?",
+    "correct_answers": [
+      "Reed Switch"
+    ],
+    "why": "Detects proximity of a magnet. Closes contacts when magnet is within a few mm of switch."
+  },
+  {
+    "question_id": 30,
+    "kind": "multi",
+    "image": "images/reed_switch_photo.png",
+    "image_source": "photo",
+    "question": "Which statements apply to this component? (Select ALL that apply)",
+    "correct_answers": [
+      "(digital)",
+      "Detects proximity of a magnet. Closes contacts when magnet is within a few mm of switch."
+    ],
+    "why": "Answer: Reed Switch"
+  },
+  {
+    "question_id": 31,
+    "kind": "mcq",
+    "image": "images/photo_diode_laser_light_detector_also_photo_transistor_photo.png",
+    "image_source": "photo",
+    "question": "What is this component?",
+    "correct_answers": [
+      "Photo-Diode (laser / light detector) \nAlso Photo-Transistor"
+    ],
+    "why": "Reacts to presence or absence of light. There are UV and IR and laser variants available for range of light sources"
+  },
+  {
+    "question_id": 32,
+    "kind": "multi",
+    "image": "images/photo_diode_laser_light_detector_also_photo_transistor_symbol.png",
+    "image_source": "symbol",
+    "question": "Which statements apply to this component? (Select ALL that apply)",
+    "correct_answers": [
+      "Reacts to presence or absence of light. There are UV and IR and laser variants available for range of light sources",
+      "They are inside rotary encoders. Used as part of beam - break systems. Sometimes used to detect ambient light (for solar lights, car headlights automatic mode)"
+    ],
+    "why": "Answer: Photo-Diode (laser / light detector) \nAlso Photo-Transistor"
+  },
+  {
+    "question_id": 33,
+    "kind": "mcq",
+    "image": "images/strain_gauge_symbol.png",
+    "image_source": "symbol",
+    "question": "What is this component?",
+    "correct_answers": [
+      "Strain Gauge"
+    ],
+    "why": "Measures applied force / weight / exact pressure gives a proportional output."
+  },
+  {
+    "question_id": 34,
+    "kind": "multi",
+    "image": "images/strain_gauge_photo.png",
+    "image_source": "photo",
+    "question": "Which statements apply to this component? (Select ALL that apply)",
+    "correct_answers": [
+      "Measures applied force / weight / exact pressure gives a proportional output.",
+      "Digital scales, robotics touch sensors (provided very fine analague detail) Detecting damage and movement in buildings/structures/aircraft fueslage (warns of extreme manouevers of an aircraft wing for instance)"
+    ],
+    "why": "Answer: Strain Gauge"
+  },
+  {
+    "question_id": 35,
+    "kind": "mcq",
+    "image": "images/hall_effect_sensor_photo.png",
+    "image_source": "photo",
+    "question": "What is this component?",
+    "correct_answers": [
+      "Hall Effect Sensor"
+    ],
+    "why": "Senses the presence, or magnitude or a magnetic field. Can be used in both digital or analogue modes."
+  },
+  {
+    "question_id": 36,
+    "kind": "multi",
+    "image": "images/hall_effect_sensor_symbol.png",
+    "image_source": "symbol",
+    "question": "Which statements apply to this component? (Select ALL that apply)",
+    "correct_answers": [
+      "Crankshaft position sensor on car engines. Measuring rotational speed of metallic moving axles. Cycle computers Greenpower motor controller speed sensors",
+      "Senses the presence, or magnitude or a magnetic field. Can be used in both digital or analogue modes."
+    ],
+    "why": "Answer: Hall Effect Sensor"
+  },
+  {
+    "question_id": 37,
+    "kind": "mcq",
+    "image": "images/tilt_switch_symbol.png",
+    "image_source": "symbol",
+    "question": "What is this component?",
+    "correct_answers": [
+      "Tilt Switch"
+    ],
+    "why": "Detects angle or orientation and provides simple on/off signal when angle exceeded - Usually a ball bearing in a metal tube. Old version used to use mercury."
+  },
+  {
+    "question_id": 38,
+    "kind": "multi",
+    "image": "images/tilt_switch_photo.png",
+    "image_source": "photo",
+    "question": "Which statements apply to this component? (Select ALL that apply)",
+    "correct_answers": [
+      "Detects angle or orientation and provides simple on/off signal when angle exceeded - Usually a ball bearing in a metal tube. Old version used to use mercury.",
+      "Pin ball machines, arcade machines. Crude safety systems (cut power /fuel if vehicle rolls over"
+    ],
+    "why": "Answer: Tilt Switch"
+  },
+  {
+    "question_id": 39,
+    "kind": "mcq",
+    "image": "images/vibration_switch_photo.png",
+    "image_source": "photo",
+    "question": "What is this component?",
+    "correct_answers": [
+      "Vibration Switch"
+    ],
+    "why": "Detects vibration by using a conductive ball on a spring inside a metal tube - When knocked the ball makes contact with the metal casing completing a circuit."
+  },
+  {
+    "question_id": 40,
+    "kind": "multi",
+    "image": "images/vibration_switch_symbol.png",
+    "image_source": "symbol",
+    "question": "Which statements apply to this component? (Select ALL that apply)",
+    "correct_answers": [
+      "Pin ball machines, arcade machines. Anti-tamper system for alarms Crude safety systems (cut power /fuel if vehicle rolls over",
+      "Detects vibration by using a conductive ball on a spring inside a metal tube - When knocked the ball makes contact with the metal casing completing a circuit."
+    ],
+    "why": "Answer: Vibration Switch"
+  },
+  {
+    "question_id": 41,
+    "kind": "mcq",
+    "image": "images/piezo_transducer_symbol.png",
+    "image_source": "symbol",
+    "question": "What is this component?",
+    "correct_answers": [
+      "Piezo Transducer"
+    ],
+    "why": "Detects sudden impact forces (and severity of force) -"
+  },
+  {
+    "question_id": 42,
+    "kind": "multi",
+    "image": "images/piezo_transducer_photo.png",
+    "image_source": "photo",
+    "question": "Which statements apply to this component? (Select ALL that apply)",
+    "correct_answers": [
+      "They only produce a momentary signal at point of impact, so no good for digital scales. Used in electronic drum kits, Knock sensors for car engines Can also be used as a crude microphone where space is at a premium. Can also be used as a speaker!",
+      "Detects sudden impact forces (and severity of force) -"
+    ],
+    "why": "Answer: Piezo Transducer"
+  },
+  {
+    "question_id": 43,
+    "kind": "mcq",
+    "image": "images/microphone_photo.png",
+    "image_source": "photo",
+    "question": "What is this component?",
+    "correct_answers": [
+      "Microphone"
+    ],
+    "why": "Turns sound into an analogue signal. Usually this sig"
+  },
+  {
+    "question_id": 44,
+    "kind": "multi",
+    "image": "images/microphone_symbol.png",
+    "image_source": "symbol",
+    "question": "Which statements apply to this component? (Select ALL that apply)",
+    "correct_answers": [
+      "Analogue",
+      "This signal is usually very weak, too weak even for a micrcontroller to read and has to go through an amplifying circuit first."
+    ],
+    "why": "Answer: Microphone"
+  },
+  {
+    "question_id": 45,
+    "kind": "mcq",
+    "image": "images/ir_proximity_sensor_symbol.png",
+    "image_source": "symbol",
+    "question": "What is this component?",
+    "correct_answers": [
+      "IR Proximity Sensor"
+    ],
+    "why": "Detects presence of an object through reflected light. Short range. Cannot tell distance."
+  },
+  {
+    "question_id": 46,
+    "kind": "multi",
+    "image": "images/ir_proximity_sensor_photo.png",
+    "image_source": "photo",
+    "question": "Which statements apply to this component? (Select ALL that apply)",
+    "correct_answers": [
+      "Detects presence of an object through reflected light. Short range. Cannot tell distance.",
+      "Detecting simple proximity of an object where touch is not allowed or might wear out quickly through repeated mechanical wear.. Robotics simple sensing. Machine safety systems."
+    ],
+    "why": "Answer: IR Proximity Sensor"
+  },
+  {
+    "question_id": 47,
+    "kind": "mcq",
+    "image": "images/laser_beam_break_sensor_pair_photo.png",
+    "image_source": "photo",
+    "question": "What is this component?",
+    "correct_answers": [
+      "Laser Beam - break sensor pair"
+    ],
+    "why": "Just an LED or laser diode paired with a photo diode. When beam broken, signal is lost."
+  },
+  {
+    "question_id": 48,
+    "kind": "multi",
+    "image": "images/laser_beam_break_sensor_pair_symbol.png",
+    "image_source": "symbol",
+    "question": "Which statements apply to this component? (Select ALL that apply)",
+    "correct_answers": [
+      "Digital",
+      "Light gate (timing fast objects) Object detection on conveyor belts (e.g. supermarket checkout)"
+    ],
+    "why": "Answer: Laser Beam - break sensor pair"
+  },
+  {
+    "question_id": 49,
+    "kind": "mcq",
+    "image": "images/rotary_encoder_symbol.png",
+    "image_source": "symbol",
+    "question": "What is this component?",
+    "correct_answers": [
+      "Rotary encoder"
+    ],
+    "why": "Senses speed or position of a rotating shaft. Also used as a HMI (human-machine-interface)"
+  },
+  {
+    "question_id": 50,
+    "kind": "multi",
+    "image": "images/rotary_encoder_photo.png",
+    "image_source": "photo",
+    "question": "Which statements apply to this component? (Select ALL that apply)",
+    "correct_answers": [
+      "Digital (but also Data output - Binary)",
+      "Human input for various machines - 3D printers, Car interior controls for volume, HVAC systems. Can be used to positional feedback of motors for robots, CNC machines"
+    ],
+    "why": "Answer: Rotary encoder"
+  },
+  {
+    "question_id": 51,
+    "kind": "mcq",
+    "image": "images/accelerometer_photo.png",
+    "image_source": "photo",
+    "question": "What is this component?",
+    "correct_answers": [
+      "Accelerometer"
+    ],
+    "why": "Measures rate of acceleration of deceleration (Note, accelerometers and gyros often come combined on One MEMS chip)"
+  },
+  {
+    "question_id": 52,
+    "kind": "multi",
+    "image": "images/accelerometer_symbol.png",
+    "image_source": "symbol",
+    "question": "Which statements apply to this component? (Select ALL that apply)",
+    "correct_answers": [
+      "Digital Data output",
+      "MEMS = Micro-Electro-Mechanical-Systems - It's basically mechanisms and sensors made on a nano scale. Used in your phone (screen orientation detector) Used in car crash systems for detecing sudden deceleration and deploying air bags."
+    ],
+    "why": "Answer: Accelerometer"
+  },
+  {
+    "question_id": 53,
+    "kind": "mcq",
+    "image": "images/gyroscope_symbol.png",
+    "image_source": "symbol",
+    "question": "What is this component?",
+    "correct_answers": [
+      "Gyroscope"
+    ],
+    "why": "Measures angle of 1 or more axis (Note, accelerometers and gyros often come combined on One MEMS chip)"
+  },
+  {
+    "question_id": 54,
+    "kind": "multi",
+    "image": "images/gyroscope_photo.png",
+    "image_source": "photo",
+    "question": "Which statements apply to this component? (Select ALL that apply)",
+    "correct_answers": [
+      "Measures angle of 1 or more axis (Note, accelerometers and gyros often come combined on One MEMS chip)",
+      "Digital Data output"
+    ],
+    "why": "Answer: Gyroscope"
+  },
+  {
+    "question_id": 55,
+    "kind": "mcq",
+    "image": "images/float_switch_photo.png",
+    "image_source": "photo",
+    "question": "What is this component?",
+    "correct_answers": [
+      "Float Switch"
+    ],
+    "why": "Detects level of liquid in a container. Can be based around a microswitch, or reed switch. Basically, floating object activates switch."
+  },
+  {
+    "question_id": 56,
+    "kind": "multi",
+    "image": "images/float_switch_symbol.png",
+    "image_source": "symbol",
+    "question": "Which statements apply to this component? (Select ALL that apply)",
+    "correct_answers": [
+      "Detects level of liquid in a container. Can be based around a microswitch, or reed switch. Basically, floating object activates switch.",
+      "Washing machines/dishwashers to prevent over--filling."
+    ],
+    "why": "Answer: Float Switch"
+  },
+  {
+    "question_id": 57,
+    "kind": "mcq",
+    "image": "images/laser_tof_time_of_flight_range_finder_symbol.png",
+    "image_source": "symbol",
+    "question": "What is this component?",
+    "correct_answers": [
+      "Laser TOF (time of flight) range finder"
+    ],
+    "why": "Like an ultrasonic, measures distance by timing how long a laser signal takes to leave and reflect."
+  },
+  {
+    "question_id": 58,
+    "kind": "multi",
+    "image": "images/laser_tof_time_of_flight_range_finder_photo.png",
+    "image_source": "photo",
+    "question": "Which statements apply to this component? (Select ALL that apply)",
+    "correct_answers": [
+      "More accurate over long distances than an ultrasonic sensor. - Lasers have a very zone of sensing - Used for surveying equipment (e.g. room measuring laser used by estate agents or builders)",
+      "Digital Data"
+    ],
+    "why": "Answer: Laser TOF (time of flight) range finder"
+  },
+  {
+    "question_id": 59,
+    "kind": "mcq",
+    "image": "images/lidar_photo.png",
+    "image_source": "photo",
+    "question": "What is this component?",
+    "correct_answers": [
+      "LIDAR"
+    ],
+    "why": "Maps a 3D environment as points of data to show position and size of objects using reflected laser light"
+  },
+  {
+    "question_id": 60,
+    "kind": "multi",
+    "image": "images/lidar_symbol.png",
+    "image_source": "symbol",
+    "question": "Which statements apply to this component? (Select ALL that apply)",
+    "correct_answers": [
+      "Autonomous vehicles, robotics",
+      "Digital Data"
+    ],
+    "why": "Answer: LIDAR"
+  },
+  {
+    "question_id": 61,
+    "kind": "mcq",
+    "image": "images/radar_symbol.png",
+    "image_source": "symbol",
+    "question": "What is this component?",
+    "correct_answers": [
+      "RADAR"
+    ],
+    "why": "Maps a 3D environment as points of data to show position and size of objects using reflected radio waves"
+  },
+  {
+    "question_id": 62,
+    "kind": "multi",
+    "image": "images/radar_photo.png",
+    "image_source": "photo",
+    "question": "Which statements apply to this component? (Select ALL that apply)",
+    "correct_answers": [
+      "Digital Data",
+      "Missile systems, air traffic control, Adapative cruise control in posh cars. Crash avoidance systems in self driving vehicles."
+    ],
+    "why": "Answer: RADAR"
+  },
+  {
+    "question_id": 63,
+    "kind": "mcq",
+    "image": "images/tachogenerator_photo.png",
+    "image_source": "photo",
+    "question": "What is this component?",
+    "correct_answers": [
+      "Tachogenerator"
+    ],
+    "why": "Basically…. It's a motor, but being spun by something else. The speed of the motor produces a voltage proportional to it's speed which can be used to sense rotational speed. Remember, Motor's backwards are generators!"
+  },
+  {
+    "question_id": 64,
+    "kind": "multi",
+    "image": "images/tachogenerator_symbol.png",
+    "image_source": "symbol",
+    "question": "Which statements apply to this component? (Select ALL that apply)",
+    "correct_answers": [
+      "Analogue (but with carefull protection for microcontrollers against over voltage",
+      "Industrial equipment, engines, measuring a turbines output speed. Providing PID control feedback to motorized robotics (e.g. navy or helicopter gun ship gun - Provides rate of change of movement feedback to accelerate/decelerate motors for reducing inertia"
+    ],
+    "why": "Answer: Tachogenerator"
+  }
+]
